@@ -157,7 +157,7 @@ Puedes modificar `map_gen.py` para diseñar tus propios niveles y volver a ejecu
 
 ## 👤 Autor
 
-**Axel** — [GitHub](https://github.com/TU-USUARIO)
+**Axel** — [GitHub](https://github.com/axprbo-source)
 
 ---
 
